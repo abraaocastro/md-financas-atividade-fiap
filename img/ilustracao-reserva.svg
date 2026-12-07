@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Ilustração de moedas empilhadas e meta alcançada">
+  <!-- sombra -->
+  <ellipse cx="118" cy="162" rx="92" ry="9" fill="#0E1A3A" opacity=".45"/>
+
+  <!-- pilha 1 -->
+  <g>
+    <rect x="34" y="118" width="52" height="40" rx="4" fill="#D99A00"/>
+    <ellipse cx="60" cy="158" rx="26" ry="7" fill="#D99A00"/>
+    <path d="M34 128h52M34 138h52M34 148h52" stroke="#B87F00" stroke-width="2"/>
+    <ellipse cx="60" cy="118" rx="26" ry="7" fill="#F7C933"/>
+  </g>
+
+  <!-- pilha 2 -->
+  <g>
+    <rect x="94" y="84" width="52" height="74" rx="4" fill="#D99A00"/>
+    <ellipse cx="120" cy="158" rx="26" ry="7" fill="#D99A00"/>
+    <path d="M94 94h52M94 104h52M94 114h52M94 124h52M94 134h52M94 144h52" stroke="#B87F00" stroke-width="2"/>
+    <ellipse cx="120" cy="84" rx="26" ry="7" fill="#F7C933"/>
+  </g>
+
+  <!-- pilha 3 -->
+  <g>
+    <rect x="154" y="52" width="52" height="106" rx="4" fill="#D99A00"/>
+    <ellipse cx="180" cy="158" rx="26" ry="7" fill="#D99A00"/>
+    <path d="M154 62h52M154 72h52M154 82h52M154 92h52M154 102h52M154 112h52M154 122h52M154 132h52M154 142h52" stroke="#B87F00" stroke-width="2"/>
+    <ellipse cx="180" cy="52" rx="26" ry="7" fill="#F7C933"/>
+  </g>
+
+  <!-- seta de crescimento -->
+  <path d="M30 96 L78 70 L112 50 L150 24" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 10"/>
+  <path d="M136 22 L154 21 L149 38" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- bandeira da meta -->
+  <path d="M180 45 V12" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M181 12 h24 l-6 7 6 7 h-24z" fill="#16A34A"/>
+
+  <!-- brilhos -->
+  <path d="M60 86 v10 M55 91 h10" stroke="#F7C933" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M216 96 v8 M212 100 h8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+</svg>

@@ -1,0 +1,177 @@
+/*
+  MD Finanças — estilos da tela Início, feitos com Tailwind CSS.
+  Código-fonte: src/input.css  →  CSS final usado pelo index.html: css/style.css
+  Para gerar de novo: npm run build
+*/
+
+/* Fonte Lato embutida no projeto (funciona sem internet) */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/lato-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/lato-latin-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('../fonts/lato-latin-900-normal.woff2') format('woff2');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base ---------- */
+@layer base {
+  body {
+    @apply bg-creme font-sans text-tinta antialiased;
+  }
+  svg.icone {
+    @apply h-5 w-5 shrink-0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+/* ---------- Padrões de componentes (identidade visual) ---------- */
+@layer components {
+  /* Tipografia */
+  .titulo-pagina {
+    @apply text-2xl font-black tracking-tight text-tinta md:text-3xl;
+  }
+  .subtitulo {
+    @apply text-sm text-neutro md:text-base;
+  }
+  .titulo-card {
+    @apply text-lg font-bold text-tinta;
+  }
+  .rotulo {
+    @apply text-sm text-neutro;
+  }
+
+  /* Cartões */
+  .card {
+    @apply rounded-card border border-borda bg-white p-4 shadow-card sm:p-5 md:p-6;
+  }
+
+  /* Botões */
+  .btn-primario {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-ouro px-5 py-3 text-sm font-bold text-marinho-escuro transition hover:brightness-95 focus:outline-none focus-visible:ring-4 focus-visible:ring-ouro/40;
+  }
+  .btn-secundario {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border-2 border-marinho px-5 py-[10px] text-sm font-bold text-marinho transition hover:bg-marinho hover:text-white focus:outline-none focus-visible:ring-4 focus-visible:ring-marinho/30;
+  }
+  .btn-icone {
+    @apply relative inline-flex h-11 w-11 items-center justify-center rounded-full border border-borda bg-white text-marinho transition hover:bg-ouro-suave;
+  }
+
+  /* Navegação lateral (desktop) */
+  .nav-link {
+    @apply flex items-center gap-3 rounded-lg border-l-4 border-transparent px-4 py-3 text-[15px] text-neutro transition hover:bg-creme hover:text-marinho;
+  }
+  .nav-link-ativo {
+    @apply border-ouro bg-ouro-suave font-bold text-marinho hover:bg-ouro-suave;
+  }
+
+  /* Navegação inferior (mobile) */
+  .nav-mobile-link {
+    @apply flex flex-1 flex-col items-center gap-1 py-2 text-[11px] text-neutro;
+  }
+  .nav-mobile-ativo {
+    @apply font-bold text-marinho;
+  }
+
+  /* Ações rápidas */
+  .acao-rapida {
+    @apply flex items-center gap-3 rounded-card border border-borda bg-white p-4 font-bold text-marinho shadow-card transition hover:-translate-y-0.5 hover:border-ouro md:p-5;
+  }
+  .acao-rapida-icone {
+    @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-ouro text-marinho-escuro;
+  }
+
+  /* Valores monetários */
+  .valor-positivo {
+    @apply font-bold text-positivo;
+  }
+  .valor-negativo {
+    @apply font-bold text-negativo;
+  }
+
+  /* Avatares / ícones de lista */
+  .avatar {
+    @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-marinho text-base font-bold text-white;
+  }
+  .icone-lista {
+    @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-ouro-suave text-marinho;
+  }
+
+  /* Gráfico de barras (CSS puro, sem JavaScript) */
+  .grafico-coluna {
+    @apply relative flex h-full flex-1 flex-col items-center justify-end gap-2;
+  }
+  .grafico-barra {
+    @apply w-full max-w-[64px] rounded-t-md bg-ouro-claro transition group-hover:bg-ouro;
+  }
+  .grafico-barra-atual {
+    @apply bg-ouro;
+  }
+  .grafico-dica {
+    @apply pointer-events-none absolute -top-2 whitespace-nowrap rounded-md bg-marinho-escuro px-2 py-1 text-xs font-bold text-white opacity-0 transition group-hover:opacity-100;
+  }
+
+  /* Barra de progresso */
+  .progresso {
+    @apply h-2.5 w-full overflow-hidden rounded-full bg-white/15;
+  }
+  .progresso-preenchido {
+    @apply h-full rounded-full bg-ouro;
+  }
+
+  /* Selo / tag */
+  .selo {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold;
+  }
+}
+
+/* ---------- Detalhes decorativos ---------- */
+@layer utilities {
+  .decoracao-circulos {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .decoracao-circulos::before,
+  .decoracao-circulos::after {
+    content: '';
+    position: absolute;
+    border-radius: 9999px;
+    z-index: -1;
+  }
+  .decoracao-circulos::before {
+    width: 220px;
+    height: 220px;
+    right: -60px;
+    top: -90px;
+    background: rgba(242, 183, 5, 0.14);
+  }
+  .decoracao-circulos::after {
+    width: 140px;
+    height: 140px;
+    right: 70px;
+    bottom: -80px;
+    background: rgba(255, 255, 255, 0.06);
+  }
+}
